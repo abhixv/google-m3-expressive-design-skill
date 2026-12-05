@@ -73,7 +73,7 @@ without noticing.
 | `visuals/` + `references/visuals.md` | **2,587 images**: anatomy diagrams, measurement specs, state grids, do/don't pairs, full-screen canonical layouts, with a greppable caption index |
 | `scripts/` | Two refresh scripts, for when Material ships an update |
 
-**Size:** text + scripts = **800 KB**. Images = **495 MB** and entirely optional, since every number
+**Size:** text + scripts = **800 KB**. Images = **280 MB** and entirely optional, since every number
 lives in the markdown. See [slim install](#slim-install-text-only).
 
 ## Install
@@ -246,7 +246,7 @@ auto-discover skills, which is why this works the same everywhere.
 
 ### Slim install (text-only)
 
-The 495 MB of images is the only heavy part. Install without them, and pull them down later if you
+The 280 MB of images is the only heavy part. Install without them, and pull them down later if you
 ever want them:
 
 ```bash
@@ -334,7 +334,7 @@ Yes. `SKILL.md` and the references are plain markdown with no Claude-specific sy
 discovers the folder automatically; every other agent needs the [pointer block](#the-pointer-block),
 which takes about thirty seconds.
 
-### Do I need the 495 MB of images?
+### Do I need the 280 MB of images?
 
 No. Every number, rule, and token lives in the markdown. The images are for reading measurement
 diagrams and canonical screens, useful when a spec is ambiguous and optional otherwise. See
@@ -374,7 +374,7 @@ Everything else keeps its own license, and [NOTICE.md](NOTICE.md) records which 
   [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) with attribution
 - **AndroidX token values** (`component-tokens.md`) are Apache License 2.0, © The Android Open Source
   Project; values extracted and reformatted, none altered
-- **Reference images** (`visuals/`) are © Google LLC, included for reference (re-encoded as WebP, max 2000px, to keep the repo small), and optional.
+- **Reference images** (`visuals/`) are © Google LLC, included for reference (PNGs stored as lossless WebP, pixel-identical to the originals; JPG and GIF unmodified), and optional.
   [Exclude them](#slim-install-text-only) if you'd rather not redistribute them.
 
 Material Design, Material You, Android, and Jetpack Compose are trademarks of Google LLC. **This

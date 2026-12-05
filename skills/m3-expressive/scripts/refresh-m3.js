@@ -19,6 +19,7 @@
  *   node refresh-m3.js routes                    list every slug -> content id
  *   node refresh-m3.js pages   <outdir>          write every page as markdown
  *   node refresh-m3.js images  <outdir>          write every page image + INDEX.tsv
+ *                                                (PNG is stored as lossless WebP when `cwebp` is on PATH)
  *
  * Token VALUES (type scale, springs, shape, elevation) do not live on the site — they load from a
  * separate design-system service that this script does not reach. Get those from the generated
@@ -32,6 +33,7 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const { spawnSync } = require('child_process');
 
 const HOST = 'https://m3.material.io';
 
@@ -77,6 +79,19 @@ async function routes() {
   const uniq = out.filter(r => !seen.has(r.fileId) && seen.add(r.fileId));
   if (!uniq.length) throw new Error('route table not found in bundle — site structure changed');
   return uniq;
+}
+
+// The repo stores PNG downloads as lossless WebP: pixel-identical, about 40% smaller. That needs libwebp's
+// `cwebp`; without it the PNG is kept and INDEX.tsv lists the .png, so the index always matches the disk.
+const hasCwebp = spawnSync('cwebp', ['-version']).status === 0;
+const webpName = rel => rel.replace(/\.png$/i, '.webp');
+function toWebp(outdir, rel) {
+  const out = webpName(rel);
+  if (out === rel || !hasCwebp) return rel;
+  const r = spawnSync('cwebp', ['-quiet', '-lossless', '-exact', '-z', '9', path.join(outdir, rel), '-o', path.join(outdir, out)]);
+  if (r.status !== 0) return rel;
+  fs.unlinkSync(path.join(outdir, rel));
+  return out;
 }
 
 const pageUrl = (v, fileId) => `${HOST}/_dsm/content/m3/${v}/${fileId}`;
@@ -194,8 +209,8 @@ async function pool(items, worker, conc = 12) {
       const base = (f.cap || 'image').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70) || 'image';
       const ext = (f.url.match(/\.(png|jpe?g|gif|webp|svg)/i) || [, 'png'])[1].toLowerCase();
       let rel = `${sub}/${base}.${ext}`, k = 2;
-      while (taken.has(rel)) rel = `${sub}/${base}-${k++}.${ext}`;
-      taken.add(rel);
+      while (taken.has(rel) || taken.has(webpName(rel))) rel = `${sub}/${base}-${k++}.${ext}`;
+      taken.add(rel); taken.add(webpName(rel));
       f.rel = rel;
     }
     for (const s of new Set(found.map(f => f.rel.split('/')[0]))) fs.mkdirSync(path.join(outdir, s), { recursive: true });
@@ -204,13 +219,14 @@ async function pool(items, worker, conc = 12) {
     let ok = 0, bad = 0;
     await pool(found, async f => {
       const dest = path.join(outdir, f.rel);
-      if (fs.existsSync(dest) && fs.statSync(dest).size > 500) { idx.push(f.rel + '\t' + f.cap); ok++; return; }
+      const have = [webpName(f.rel), f.rel].find(r => fs.existsSync(path.join(outdir, r)) && fs.statSync(path.join(outdir, r)).size > 500);
+      if (have) { idx.push(toWebp(outdir, have) + '\t' + f.cap); ok++; return; }
       for (let a = 0; a < 3; a++) {
         try {
           const buf = await get(f.url, true);
           if (buf.length < 500) break;
           fs.writeFileSync(dest, buf);
-          idx.push(f.rel + '\t' + f.cap);
+          idx.push(toWebp(outdir, f.rel) + '\t' + f.cap);
           ok++;
           return;
         } catch (e) { await new Promise(r => setTimeout(r, 400 * (a + 1))); }
@@ -220,6 +236,7 @@ async function pool(items, worker, conc = 12) {
     idx.sort();
     fs.writeFileSync(path.join(outdir, 'INDEX.tsv'), idx.join('\n') + '\n');
     console.error(`downloaded ${ok}, failed ${bad}`);
+    if (!hasCwebp) console.error('cwebp not found: PNG files kept as downloaded (install libwebp to store them as lossless WebP)');
     return;
   }
 

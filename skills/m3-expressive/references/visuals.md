@@ -66,7 +66,7 @@ One folder per M3 page, named after its route with `/` replaced by `_`:
 - Captions are Material's own words — quote them rather than paraphrasing what you think you see.
 - A diagram's numbered callouts are meaningless without the matching anatomy list; read the component
   reference alongside the image.
-- These are **WebP renders of the guidelines** (re-encoded from Google's PNG/JPG/GIF, max 2000px), not source assets. Don't treat pixel-measured
+- These are **renders of the guidelines**, not source assets. PNGs are stored as lossless WebP (pixel-identical to Google's files, original dimensions); JPG and GIF files are untouched. Don't treat pixel-measured
   values as spec — the numbers in `tokens.md` and `components/*.md` are authoritative.
 - Images were captured from m3.material.io in July 2026. If a user's platform version differs, the
   written specs age better than the renders.

@@ -54,8 +54,8 @@ stamp it came from.
 
 `skills/m3-expressive/visuals/` contains 2,587 images published on <https://m3.material.io>
 (anatomy diagrams, measurement specs, state grids, do/don't pairs, canonical screens). They are
-Google's assets, included here for reference alongside the guidance they illustrate (re-encoded from the original
-PNG/GIF to WebP and downscaled to at most 2000px to keep the repository small; content is otherwise unchanged), and
+Google's assets, included here for reference alongside the guidance they illustrate (PNG files are stored as lossless WebP,
+pixel-identical to the originals, to keep the repository small; JPG and GIF files are unmodified), and
 they remain Google's copyright.
 
 They are **not required**, since every number and rule lives in the markdown. If you would rather not

@@ -2,7 +2,7 @@ building-with-m3-expressive/break-from-the-surrounding-shape-style-to-draw-atten
 building-with-m3-expressive/expressive-app-bars-toolbars-and-buttons.webp	Expressive app bars, toolbars, and buttons.
 building-with-m3-expressive/expressive-typography-can-enhance-hierarchy-and-add-personality.webp	Expressive typography can enhance hierarchy and add personality.
 building-with-m3-expressive/group-similar-content-into-informative-groupings.webp	Group similar content into informative groupings.
-building-with-m3-expressive/material-design.webp	Material Design
+building-with-m3-expressive/material-design.jpg	Material Design
 building-with-m3-expressive/smaller-shapes-can-result-in-essential-actions-looking-less-important.webp	Smaller shapes can result in essential actions looking less important.
 building-with-m3-expressive/the-expressive-color-system-can-create-a-wide-range-of-accessible-pale.webp	The expressive color system can create a wide range of accessible palettes.
 building-with-m3-expressive/the-shape-library-has-35-iconic-shapes-which-can-be-used-to-add-visual.webp	The shape library has 35 iconic shapes, which can be used to add visual interest to decorative elements.
@@ -73,7 +73,7 @@ components_app-bars/containerleading-buttontrailing-elementsheadlinesubtitle.web
 components_app-bars/containerleading-icon-buttonhinted-search-texttrailing-icon-or-avatars.webp	ContainerLeading icon buttonHinted search textTrailing icon or avatarSearch container
 components_app-bars/default-heights-were-chosen-to-ensure-readability-of-on-screen-element.webp	Default heights were chosen to ensure readability of on-screen elements
 components_app-bars/don-t-make-an-app-bar-shorter-than-its-default-height.webp	Don't make an app bar shorter than its default height
-components_app-bars/don-t-overlap-the-app-bar-orbiter-and-spatial-panel.webp	Don’t overlap the app bar orbiter and spatial panel
+components_app-bars/don-t-overlap-the-app-bar-orbiter-and-spatial-panel.jpg	Don’t overlap the app bar orbiter and spatial panel
 components_app-bars/don-t-put-multiple-filled-or-tonal-buttons-in-the-app-bar.webp	Don’t put multiple filled or tonal buttons in the app bar
 components_app-bars/don-t-use-curved-shapes-this-implies-that-the-container-can-expand-upo.webp	Don’t use curved shapes. This implies that the container can expand upon interaction.
 components_app-bars/don-t-use-three-icons-and-an-avatar-in-a-search-app-bar.webp	Don’t use three icons and an avatar in a search app bar
@@ -1512,9 +1512,9 @@ components_time-pickers/the-container-includes-all-time-picker-elements.webp	The
 components_time-pickers/the-hour-and-minute-fields-have-the-text-input-role.webp	The hour and minute fields have the text input role
 components_time-pickers/the-keyboard-icon-allows-people-to-switch-between-the-dial-selector-pi.webp	The keyboard icon allows people to switch between the dial selector (pictured) and the input selector
 components_time-pickers/the-time-picker-should-change-to-fit-the-size-of-the-screen-so-the-tim.webp	The time picker should change to fit the size of the screen so the time picker is always fully visible
-components_time-pickers/time-picker-dial-color-roles-used-for-light-and-dark-themes-on-surface.webp	Time picker dial color roles used for light and dark themes:On surface variantOn surfaceSurface container highestOn surfaceTertiary containerOn tertiary containerSurface container highOutlineOn surfacePrimaryOn primaryPrimaryOn surface variantOn surfaceSurface container highestOn primary containerPrimary container
+components_time-pickers/time-picker-dial-color-roles-used-for-light-and-dark-themes-on-surface.jpg	Time picker dial color roles used for light and dark themes:On surface variantOn surfaceSurface container highestOn surfaceTertiary containerOn tertiary containerSurface container highOutlineOn surfacePrimaryOn primaryPrimaryOn surface variantOn surfaceSurface container highestOn primary containerPrimary container
 components_time-pickers/time-picker-dialtime-picker-input.webp	Time picker dialTime picker input
-components_time-pickers/time-picker-input-color-roles-used-for-light-and-dark-themes-on-surfac.webp	Time picker input color roles used for light and dark themes:On surface variantOn surfaceSurface container highestOn surfaceTertiary containerOn tertiary containerSurface container highOutlineOn surfacePrimaryOn surface variantOn primary containerPrimary container
+components_time-pickers/time-picker-input-color-roles-used-for-light-and-dark-themes-on-surfac.jpg	Time picker input color roles used for light and dark themes:On surface variantOn surfaceSurface container highestOn surfaceTertiary containerOn tertiary containerSurface container highOutlineOn surfacePrimaryOn surface variantOn primary containerPrimary container
 components_time-pickers/time-picker-input-padding-and-size-measurements.webp	Time picker input padding and size measurements
 components_time-pickers/time-pickers-shouldn-t-scroll.webp	Time pickers shouldn’t scroll
 components_time-pickers/vertical-layout-default-on-mobile-horizontal-layout.webp	Vertical layout (default on mobile) Horizontal layout
@@ -1787,13 +1787,13 @@ foundations_content-design_style-guide/when-an-abbreviation-is-appropriate-make-
 foundations_content-design_style-guide/write-from-a-user-s-point-of-view-by-emphasizing-their-perspective-wit.webp	Write from a user’s point of view by emphasizing their perspective with “you” and “your”
 foundations_content-design_style-guide/write-from-the-user-s-point-of-view-to-help-them-take-action.webp	Write from the user’s point of view to help them take action
 foundations_customization/a-user-generated-color-scheme-can-flow-through-apps-that-use-a-custom-.webp	A user-generated color scheme can flow through apps that use a custom theme
-foundations_customization/apps-can-take-on-an-array-of-colors-from-baseline-schemes-user-generat.webp	Apps can take on an array of colors from baseline schemes, user-generated dynamic colors, or custom colors
+foundations_customization/apps-can-take-on-an-array-of-colors-from-baseline-schemes-user-generat.gif	Apps can take on an array of colors from baseline schemes, user-generated dynamic colors, or custom colors
 foundations_customization/examples-of-4-identical-mobile-ui-screens-using-4-different-color-sets.webp	Examples of 4 identical mobile UI screens using 4 different color sets
 foundations_customization/examples-of-brand-attributes-left-that-can-be-used-to-generate-and-app.webp	Examples of brand attributes (left) that can be used to generate and apply a dynamic color scheme (right)
 foundations_customization/examples-of-color-roles-in-the-plant-care-ui-mapped-to-design-tokens.webp	Examples of color roles in the Plant Care UI mapped to design tokens
 foundations_customization/the-material-theme-builder-figma-plugin-helps-you-create-custom-color-.webp	The Material Theme Builder Figma plugin helps you create custom color schemes and export to multiple code formats
 foundations_design-tokens/a-button-that-receives-its-container-color-through-a-system-of-three-t.webp	A button that receives its container color through a system of three tokens that define scalable color values. The color tokens point to a specific hex value that can easily change without impacting the token syntax.
-foundations_design-tokens/as-design-systems-evolve-certain-values-will-change-with-design-tokens.webp	As design systems evolve, certain values will change. With design tokens, we can track changes and ensure consistency across our products.
+foundations_design-tokens/as-design-systems-evolve-certain-values-will-change-with-design-tokens.gif	As design systems evolve, certain values will change. With design tokens, we can track changes and ensure consistency across our products.
 foundations_design-tokens/color-and-typography-reference-tokens-and-their-values.webp	Color and typography reference tokens and their values
 foundations_design-tokens/communicates-design-systemcommunicates-token-classcommunicates-token-s.webp	Communicates design systemCommunicates token classCommunicates token’s purpose
 foundations_design-tokens/component-tokens-system-tokens-reference-tokens-and-their-values.webp	Component tokens, system tokens, reference tokens, and their values
@@ -2244,23 +2244,23 @@ foundations_xr_design/arbitrary-layout-panels-are-placed-freely-in-space-best-fo
 foundations_xr_design/at-a-1-75-meter-launch-distance-a-spatial-panel-s-size-is-1024x720dp.webp	At a 1.75 meter launch distance, a spatial panel's size is 1024x720dp
 foundations_xr_design/curved-layout-panels-curve-around-the-person-best-for-immersive-media-.webp	Curved layout: Panels curve around the person. Best for immersive media or wide-format dashboards.
 foundations_xr_design/flat-layout-panels-are-arranged-in-a-straight-line-best-for-comparing-.webp	Flat layout: Panels are arranged in a straight line. Best for comparing information side by side.
-foundations_xr_design/in-xr-a-material-menu-uses-elevation-to-appear-in-3d.webp	In XR, a Material menu uses elevation to appear in 3D
+foundations_xr_design/in-xr-a-material-menu-uses-elevation-to-appear-in-3d.gif	In XR, a Material menu uses elevation to appear in 3D
 foundations_xr_design/in-xr-icon-buttons-should-have-a-56dp-target-size-and-4dp-offset.webp	In XR, icon buttons should have a 56dp target size and 4dp offset
 foundations_xr_design/place-primary-content-in-the-center-41-of-a-person-s-field-of-view.webp	Place primary content in the center 41° of a person’s field of view
 foundations_xr_design/place-the-panel-s-vertical-center-5-below-eye-level-to-maximize-comfor.webp	Place the panel's vertical center 5° below eye level to maximize comfort
 foundations_xr_design/positioning-content-in-a-person-s-field-of-view-keeps-the-ui-visible-a.webp	Positioning content in a person’s field of view keeps the UI visible and minimizes the need for excessive head or body movement
 foundations_xr_design/use-56dp-or-larger-target-sizes-for-interactive-elements.webp	Use 56dp or larger target sizes for interactive elements
 m3-expressive-motion-theming/austin-fisher-sr-ux-content-designer.webp	Austin Fisher, Sr. UX Content Designer
-m3-expressive-motion-theming/effects-springs-applied-to-color.webp	Effects springs applied to color.
-m3-expressive-motion-theming/effects-springs-applied-to-opacity.webp	Effects springs applied to opacity.
+m3-expressive-motion-theming/effects-springs-applied-to-color.gif	Effects springs applied to color.
+m3-expressive-motion-theming/effects-springs-applied-to-opacity.gif	Effects springs applied to opacity.
 m3-expressive-motion-theming/expressive-and-standard-motionscheme.webp	Expressive and Standard MotionScheme
-m3-expressive-motion-theming/gus-sonoda-sr-staff-motion-designer.webp	Gus Sonoda, Sr. Staff Motion Designer
+m3-expressive-motion-theming/gus-sonoda-sr-staff-motion-designer.jpg	Gus Sonoda, Sr. Staff Motion Designer
+m3-expressive-motion-theming/image.gif	
 m3-expressive-motion-theming/image.webp	
-m3-expressive-motion-theming/image-2.webp	
 m3-expressive-motion-theming/rebecca-franks-developer-relations-engineer-android.webp	Rebecca Franks, Developer Relations Engineer, Android
-m3-expressive-motion-theming/spatial-springs-applied-to-movement.webp	Spatial springs applied to movement.
-m3-expressive-motion-theming/spatial-springs-applied-to-rotation.webp	Spatial springs applied to rotation.
-material-is-compose-first/material-android.webp	Material Android
+m3-expressive-motion-theming/spatial-springs-applied-to-movement.gif	Spatial springs applied to movement.
+m3-expressive-motion-theming/spatial-springs-applied-to-rotation.gif	Spatial springs applied to rotation.
+material-is-compose-first/material-android.jpg	Material Android
 material-is-compose-first/text-compose-material-3-is-going-stable.webp	Text: Compose Material 3 is going stable.
 styles/color-is-used-to-express-style-and-communicate-meaning-with-dynamic-co.webp	Color is used to express style and communicate meaning. With dynamic color, Material puts personal color preferences and individual needs at the forefront of systematic color application.
 styles/elevation-is-the-relative-distance-between-two-surfaces-along-the-z-ax.webp	Elevation is the relative distance between two surfaces along the z-axis. All surfaces and components have elevation values.
@@ -2284,7 +2284,7 @@ styles_color_advanced/when-many-types-of-information-and-actions-share-a-screen-
 styles_color_advanced/you-can-define-your-own-dynamic-scheme-to-reflect-a-user-s-wallpaper-b.webp	You can define your own dynamic scheme to reflect a user's wallpaper but control other aspects such as the colors' vibrancy.Colors produced dynamically from a user's red wallpaper following default specsColors produced dynamically from the same wallpaper following custom-defined specs
 styles_color_advanced/you-can-input-your-own-colors-to-produce-a-static-baseline-scheme-in-t.webp	You can input your own colors to produce a static baseline scheme. In this example, colors from the logo are inputted to produce primary, secondary, and tertiary colors.
 styles_color_choosing-a-scheme/colors-are-static-in-the-baseline-color-scheme.webp	Colors are static in the baseline color scheme
-styles_color_choosing-a-scheme/while-the-actual-colors-may-change-the-color-role-mappings-remain-the-.webp	While the actual colors may change, the color role mappings remain the same across dynamic color schemes
+styles_color_choosing-a-scheme/while-the-actual-colors-may-change-the-color-role-mappings-remain-the-.gif	While the actual colors may change, the color role mappings remain the same across dynamic color schemes
 styles_color_dynamic/an-app-colored-with-a-dynamic-content-based-scheme-sourced-from-the-in.webp	An app colored with a dynamic content-based scheme sourced from the in-app album art.
 styles_color_dynamic/an-app-colored-with-a-dynamic-user-generated-scheme-sourced-from-the-u.webp	An app colored with a dynamic user-generated scheme sourced from the user's red wallpaper.
 styles_color_dynamic/an-app-colored-with-schemes-from-multiple-sources-content-based-color-.webp	An app colored with schemes from multiple sources.Content-based color sourced from the in-app photoUser-generated color sourced from the user's wallpaper
@@ -2583,5 +2583,5 @@ whats-new-at-io26/compose-material-3-is-going-stable.webp	Compose Material 3 is 
 whats-new-at-io26/design-for-immersive-xr-to-create-immersive-environments-using-spatial.webp	Design for immersive XR to create immersive environments using spatial panels and depth-based elevation
 whats-new-at-io26/design-for-watches-using-a-physics-based-motion-system-arc-text-styles.webp	Design for watches using a physics-based motion system, arc text styles, and edge-hugging containers
 whats-new-at-io26/expressive-lists-and-menus-showcasing-vibrant-expressive-designs.webp	Expressive lists and menus showcasing vibrant, expressive designs.
-whats-new-at-io26/material-design.webp	Material Design
+whats-new-at-io26/material-design.jpg	Material Design
 whats-new-at-io26/use-the-expressive-layout-scaffold-to-adapt-screens-across-breakpoints.webp	Use the expressive layout scaffold to adapt screens across breakpoints
